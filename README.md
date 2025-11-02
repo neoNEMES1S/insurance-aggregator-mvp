@@ -192,3 +192,4 @@ MIT License - feel free to use this project for your own purposes.
 
 For issues and questions, please open an issue on GitHub.
 
+# insurance-aggregator-mvp
