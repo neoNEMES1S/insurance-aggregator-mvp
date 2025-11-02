@@ -156,12 +156,33 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 
 ## Deployment
 
-### Deploy to Vercel
+### Quick Deployment
 
-1. Push your code to GitHub
-2. Import project in [Vercel](https://vercel.com)
-3. Add environment variables in Vercel dashboard
-4. Deploy!
+See [QUICK_DEPLOY.md](./QUICK_DEPLOY.md) for a quick reference guide.
+
+### Detailed Deployment Guide
+
+See [GITHUB_AND_VERCEL_DEPLOYMENT.md](./GITHUB_AND_VERCEL_DEPLOYMENT.md) for step-by-step instructions.
+
+### Summary
+
+1. **Push to GitHub**:
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+2. **Deploy to Vercel**:
+   - Import from GitHub at [vercel.com](https://vercel.com)
+   - Add environment variables (Supabase URL and Anon Key)
+   - Deploy!
+
+3. **Configure Supabase**:
+   - Add Vercel URL to Supabase redirect URLs
+   - Create admin user on production
+
+✅ **Automatic deployments**: Every push to GitHub auto-deploys to Vercel!
 
 ## License
 
